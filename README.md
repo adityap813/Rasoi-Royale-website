@@ -87,9 +87,9 @@ No installation or build step is needed.
 
 ## 👤 Author
 
-**Your Name**
-- LinkedIn: [your-profile](https://www.linkedin.com/in/your-profile)
-- GitHub: [@your-username](https://github.com/your-username)
+**Aditya Pal**
+- LinkedIn: [My profile](www.linkedin.com/in/aditya-pal-23046a454)
+- GitHub: [@adityap813](https://github.com/adityap813)
 
 Open to freelance website projects. Feel free to reach out!
 
