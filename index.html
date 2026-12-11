@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rasoi Royale — Authentic Indian Restaurant</title>
+  <meta name="claude:search" content="A one-page website for a fictional Indian restaurant, built as a freelance portfolio demo. Visitors browse a filterable menu of Indian dishes drawn as illustrations, add items to an order cart, read and post reviews, and book a table. It has a deep maroon, saffron and gold palette with scroll animations, like a premium restaurant landing page.">
+  <meta name="description" content="Rasoi Royale — authentic Indian cuisine, tandoor specials, dum biryani and royal thalis. Order online or reserve a table.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo"><i class="fa-solid fa-fire-flame-curved"></i></div>
+      <p>Rasoi Royale</p>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#home" class="logo" aria-label="Rasoi Royale home">
+        <span class="logo-mark"><i class="fa-solid fa-fire-flame-curved"></i></span>
+        <span class="logo-text">Rasoi <em>Royale</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#specials" class="nav-link">Specials</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-mobile-cta"><a href="#reservation" class="btn btn-primary btn-block">Book a Table</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open your order">
+          <i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#reservation" class="btn btn-primary btn-sm nav-cta">Book a Table</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-pattern"></div>
+      <div class="spice-particles" id="particles"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow reveal" data-delay="500">Authentic Indian Cuisine · Since 1998</span>
+          <h1 class="hero-title reveal" data-delay="650">A Royal Feast of <span class="highlight">Spices</span> &amp; Tradition</h1>
+          <p class="hero-text reveal" data-delay="800">From smoky tandoori kebabs to slow-cooked dal makhani and fragrant dum biryani, every dish is crafted with hand-ground masalas and recipes passed down through generations.</p>
+          <div class="hero-btns reveal" data-delay="950">
+            <a href="#menu" class="btn btn-primary">Explore Menu <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#reservation" class="btn btn-outline"><i class="fa-regular fa-calendar-check"></i> Reserve a Table</a>
+          </div>
+          <div class="hero-stats reveal" data-delay="1100">
+            <div class="stat"><strong class="counter" data-target="28">0</strong><span>Years of taste</span></div>
+            <div class="stat"><strong class="counter" data-target="120" data-suffix="+">0</strong><span>Signature dishes</span></div>
+            <div class="stat"><strong class="counter" data-target="4.8" data-decimals="1">0</strong><span>Guest rating</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal-zoom" data-delay="600">
+          <div class="thali-wrap">
+            <div class="thali" id="heroThali"></div>
+            <div class="float-card fc-1"><i class="fa-solid fa-pepper-hot"></i><div><strong>Fresh Spices</strong><span>Ground every morning</span></div></div>
+            <div class="float-card fc-2"><i class="fa-solid fa-star"></i><div><strong>4.8 / 5</strong><span>Loved by our guests</span></div></div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-frame">
+            <div class="about-dish" id="aboutDish"></div>
+          </div>
+          <div class="about-badge"><strong>28</strong><span>Years of<br>Heritage</span></div>
+          <div class="about-chip"><i class="fa-solid fa-award"></i> Best Biryani in Town</div>
+        </div>
+        <div class="about-content reveal-right">
+          <span class="section-tag tag-left">Our Story</span>
+          <h2 class="section-title">Where Every Spice Tells a Story</h2>
+          <p>Born in 1998 in a small Old Delhi kitchen, Rasoi Royale began with a single clay tandoor and a family recipe book. Today Chef Arjun Mehra and his team still grind every masala in-house each morning, slow-cook our dals overnight, and bake breads to order.</p>
+          <p>From Punjab's smoky tandoor to Hyderabad's dum biryani and the coconut curries of the South, our menu is a journey across India, served with warm, old-fashioned hospitality.</p>
+          <div class="about-features">
+            <div class="feature"><i class="fa-solid fa-fire"></i><h4>Clay Tandoor</h4><p>Charcoal-fired, the traditional way</p></div>
+            <div class="feature"><i class="fa-solid fa-mortar-pestle"></i><h4>Hand-ground Masalas</h4><p>Blended fresh every morning</p></div>
+            <div class="feature"><i class="fa-solid fa-seedling"></i><h4>Farm Fresh</h4><p>Local produce, delivered daily</p></div>
+          </div>
+          <div class="signature">
+            <span class="script">Arjun Mehra</span>
+            <div><strong>Chef Arjun Mehra</strong><small>Founder &amp; Head Chef</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Our Menu</span>
+          <h2 class="section-title">Discover Our Delicacies</h2>
+          <p class="section-sub">Tap any dish for details, add your favourites to the order, and filter by category or veg-only.</p>
+        </div>
+        <div class="menu-toolbar reveal">
+          <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Menu categories"></div>
+          <div class="menu-tools">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="search" id="menuSearch" placeholder="Search dishes, e.g. paneer" aria-label="Search dishes">
+            </div>
+            <label class="veg-toggle">
+              <input type="checkbox" id="vegOnly">
+              <span class="switch"></span>
+              <span><span class="diet veg"></span> Veg only</span>
+            </label>
+          </div>
+        </div>
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+        <div class="menu-empty" id="menuEmpty" hidden>
+          <i class="fa-solid fa-bowl-food"></i>
+          <p>No dishes match your search. Try another word or category.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SPECIALS ============ -->
+    <section class="specials section" id="specials">
+      <div class="container">
+        <div class="section-head light reveal">
+          <span class="section-tag">Chef's Specials</span>
+          <h2 class="section-title">Signature Dishes of the House</h2>
+          <p class="section-sub">The plates our guests come back for, again and again.</p>
+        </div>
+        <div class="specials-grid" id="specialsGrid"></div>
+
+        <div class="offer-banner reveal-zoom">
+          <div class="offer-text">
+            <span class="offer-label"><i class="fa-solid fa-gift"></i> Weekend Feast Offer</span>
+            <h3>Flat 20% off on orders above ₹999</h3>
+            <p>Use code <code>ROYAL20</code> at checkout. Offer ends in:</p>
+          </div>
+          <div class="countdown" id="countdown" aria-label="Time left on offer">
+            <div class="cd-box"><strong id="cdH">00</strong><span>Hours</span></div>
+            <div class="cd-box"><strong id="cdM">00</strong><span>Mins</span></div>
+            <div class="cd-box"><strong id="cdS">00</strong><span>Secs</span></div>
+          </div>
+          <a href="#menu" class="btn btn-light">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What Our Guests Say</h2>
+          <p class="section-sub">Real words from our dining room. Had a meal with us? Leave your own review.</p>
+        </div>
+        <p class="demo-note"><i class="fa-solid fa-circle-info"></i> Sample reviews for this demo site. New reviews you post appear instantly.</p>
+        <div class="reviews-layout">
+          <div class="rating-summary reveal-left">
+            <div class="rating-big" id="ratingAvg">0.0</div>
+            <div class="stars" id="ratingStars"></div>
+            <p class="rating-count" id="ratingCount"></p>
+            <div class="rating-bars" id="ratingBars"></div>
+            <button class="btn btn-primary btn-block" id="writeReviewBtn"><i class="fa-solid fa-pen-to-square"></i> Write a Review</button>
+          </div>
+          <div class="reviews-slider reveal-right">
+            <div class="reviews-track" id="reviewsTrack" tabindex="0" aria-label="Guest reviews, use arrow keys to scroll"></div>
+            <div class="slider-controls">
+              <button class="slider-btn" id="revPrev" aria-label="Previous reviews"><i class="fa-solid fa-arrow-left"></i></button>
+              <div class="slider-dots" id="revDots"></div>
+              <button class="slider-btn" id="revNext" aria-label="Next reviews"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVATION ============ -->
+    <section class="reservation section" id="reservation">
+      <div class="res-deco res-deco-1"></div>
+      <div class="res-deco res-deco-2"></div>
+      <div class="container reservation-grid">
+        <div class="reservation-info reveal-left">
+          <span class="section-tag tag-left">Reservations</span>
+          <h2 class="section-title">Book Your Royal Table</h2>
+          <p>Celebrating something special or just craving a great meal? Reserve in under a minute and we'll have your table ready.</p>
+          <ul class="info-list">
+            <li><i class="fa-regular fa-clock"></i><div><strong>Opening Hours</strong><span>Lunch 12:00 – 3:30 PM · Dinner 7:00 – 11:30 PM</span></div></li>
+            <li><i class="fa-solid fa-phone"></i><div><strong>Call for Bookings</strong><span>+91 98765 43210</span></div></li>
+            <li><i class="fa-solid fa-champagne-glasses"></i><div><strong>Private Dining</strong><span>Celebrations for up to 40 guests</span></div></li>
+            <li><i class="fa-solid fa-music"></i><div><strong>Live Ghazal Nights</strong><span>Every Friday &amp; Saturday from 8 PM</span></div></li>
+          </ul>
+        </div>
+
+        <form class="reservation-form reveal-right" id="reservationForm" novalidate>
+          <h3 class="form-title">Reserve a Table</h3>
+          <p class="form-sub">We'll confirm your booking instantly.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="resName">Full name</label>
+              <div class="input-wrap"><i class="fa-regular fa-user"></i><input id="resName" name="name" type="text" placeholder="Your name" data-rule="name" autocomplete="name"></div>
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="resPhone">Mobile number</label>
+              <div class="input-wrap"><i class="fa-solid fa-mobile-screen"></i><input id="resPhone" name="phone" type="tel" placeholder="98765 43210" data-rule="phone" autocomplete="tel"></div>
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="resEmail">Email</label>
+              <div class="input-wrap"><i class="fa-regular fa-envelope"></i><input id="resEmail" name="email" type="email" placeholder="you@example.com" data-rule="email" autocomplete="email"></div>
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="resGuests">Guests</label>
+              <div class="input-wrap"><i class="fa-solid fa-user-group"></i>
+                <select id="resGuests" name="guests" data-rule="required">
+                  <option value="">Select guests</option>
+                  <option>1 Guest</option><option selected>2 Guests</option><option>3 Guests</option><option>4 Guests</option>
+                  <option>5 Guests</option><option>6 Guests</option><option>8 Guests</option><option>10+ Guests</option>
+                </select>
+              </div>
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="resDate">Date</label>
+              <div class="input-wrap"><i class="fa-regular fa-calendar"></i><input id="resDate" name="date" type="date" data-rule="date"></div>
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="resTime">Time</label>
+              <div class="input-wrap"><i class="fa-regular fa-clock"></i><select id="resTime" name="time" data-rule="required"></select></div>
+              <span class="error-msg"></span>
+            </div>
+            <div class="field full">
+              <label for="resOccasion">Occasion (optional)</label>
+              <div class="input-wrap"><i class="fa-solid fa-cake-candles"></i>
+                <select id="resOccasion" name="occasion">
+                  <option value="">Just dining</option><option>Birthday</option><option>Anniversary</option>
+                  <option>Business meal</option><option>Family get-together</option><option>Date night</option>
+                </select>
+              </div>
+            </div>
+            <div class="field full">
+              <label for="resNotes">Special requests (optional)</label>
+              <div class="input-wrap textarea"><i class="fa-regular fa-comment-dots"></i><textarea id="resNotes" name="notes" rows="3" placeholder="Window seat, high chair, allergies…"></textarea></div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block form-submit"><i class="fa-regular fa-calendar-check"></i> Confirm Reservation</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Find Us</span>
+          <h2 class="section-title">Visit Rasoi Royale</h2>
+          <p class="section-sub">In the heart of the city, with valet parking and a warm welcome.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="contact-card reveal"><i class="fa-solid fa-location-dot"></i><h4>Address</h4><p>14 Heritage Lane, Hauz Khas Village, New Delhi 110016</p></div>
+            <div class="contact-card reveal" data-delay="100"><i class="fa-solid fa-phone-volume"></i><h4>Call Us</h4><p><a href="tel:+919876543210">+91 98765 43210</a><br>+91 11 4000 2026</p></div>
+            <div class="contact-card reveal" data-delay="200"><i class="fa-regular fa-envelope-open"></i><h4>Email</h4><p><a href="mailto:hello@rasoiroyale.in">hello@rasoiroyale.in</a><br>events@rasoiroyale.in</p></div>
+            <div class="contact-card reveal" data-delay="300"><i class="fa-regular fa-clock"></i><h4>Hours</h4><p>Mon – Sun<br>12–3:30 PM · 7–11:30 PM</p><span class="status-pill" id="openStatus"></span></div>
+          </div>
+          <div class="map-card reveal-right">
+            <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="600" height="420" fill="#f1e7d4"/>
+              <g fill="#e7d9bf">
+                <rect x="30" y="20" width="120" height="70" rx="6"/><rect x="180" y="20" width="90" height="60" rx="6"/>
+                <rect x="300" y="190" width="110" height="80" rx="6"/><rect x="440" y="200" width="130" height="70" rx="6"/>
+                <rect x="40" y="320" width="100" height="80" rx="6"/><rect x="330" y="300" width="80" height="100" rx="6"/>
+                <rect x="450" y="300" width="120" height="90" rx="6"/><rect x="180" y="300" width="110" height="60" rx="6"/>
+              </g>
+              <path d="M30 170 q60 -40 130 -10 t 90 60 l -20 60 h -200 z" fill="#cfe0b4"/>
+              <circle cx="490" cy="90" r="62" fill="#cfe0b4"/>
+              <g fill="#a9c98a"><circle cx="470" cy="70" r="9"/><circle cx="505" cy="100" r="11"/><circle cx="480" cy="118" r="7"/><circle cx="90" cy="200" r="9"/><circle cx="130" cy="225" r="7"/></g>
+              <path d="M-10 128 C 120 98, 200 178, 320 148 S 520 68, 620 118" fill="none" stroke="#b9d6e3" stroke-width="26"/>
+              <g stroke="#fff" stroke-linecap="round" fill="none">
+                <path d="M0 290 H600" stroke-width="16"/><path d="M290 0 V420" stroke-width="16"/>
+                <path d="M160 0 L 230 420" stroke-width="9"/><path d="M420 0 V420" stroke-width="9"/>
+                <path d="M0 60 H600" stroke-width="7"/><path d="M0 380 H600" stroke-width="7"/>
+              </g>
+              <path d="M0 230 Q 300 250 600 180" stroke="#f4c27a" stroke-width="14" fill="none"/>
+              <g font-family="Poppins, sans-serif" font-size="13" fill="#9a8466">
+                <text x="40" y="250">Deer Park</text><text x="455" y="160">Rose Garden</text><text x="300" y="283">Aurobindo Marg</text>
+              </g>
+            </svg>
+            <div class="map-pin"><span class="pin-pulse"></span><i class="fa-solid fa-location-dot"></i></div>
+            <div class="map-info">
+              <div><strong>Rasoi Royale</strong><span>Hauz Khas Village, New Delhi</span></div>
+              <button class="btn btn-dark btn-sm" id="copyAddress"><i class="fa-regular fa-copy"></i> Copy address</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-mark"><i class="fa-solid fa-fire-flame-curved"></i></span><span class="logo-text">Rasoi <em>Royale</em></span></a>
+        <p>Authentic Indian flavours, slow-cooked with love and served with royal hospitality since 1998.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram" data-social><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook" data-social><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn" data-social><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube" data-social><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about"><i class="fa-solid fa-angle-right"></i> Our Story</a></li>
+          <li><a href="#menu"><i class="fa-solid fa-angle-right"></i> Menu</a></li>
+          <li><a href="#specials"><i class="fa-solid fa-angle-right"></i> Chef's Specials</a></li>
+          <li><a href="#reviews"><i class="fa-solid fa-angle-right"></i> Reviews</a></li>
+          <li><a href="#reservation"><i class="fa-solid fa-angle-right"></i> Book a Table</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <ul class="hours-list">
+          <li><span>Monday – Thursday</span><span>12 – 11 PM</span></li>
+          <li><span>Friday – Saturday</span><span>12 – 11:30 PM</span></li>
+          <li><span>Sunday</span><span>12 – 11:30 PM</span></li>
+          <li><span>Kitchen break</span><span>3:30 – 7 PM</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p class="footer-note">Get festive menus, chef's recipes and members-only offers.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="email" id="newsEmail" placeholder="Your email address" aria-label="Email for newsletter">
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Rasoi Royale · Demo concept website for a fictional restaurant.</p>
+      <p class="credit">Designed &amp; developed by <strong>Aditya Pal</strong></p>
+    </div>
+  </footer>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Your order">
+    <div class="cart-head">
+      <h3><i class="fa-solid fa-bag-shopping"></i> Your Order</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Close order"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="coupon">
+        <input type="text" id="couponInput" placeholder="Coupon code" maxlength="12" aria-label="Coupon code">
+        <button id="couponBtn">Apply</button>
+      </div>
+      <p class="coupon-msg" id="couponMsg"></p>
+      <div class="totals" id="cartTotals"></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </aside>
+
+  <!-- ============ MODAL ============ -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-box" tabindex="-1">
+      <button class="icon-btn modal-close" data-close-modal aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+  <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/data.js"></script>
+  <script src="js/dish-art.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
